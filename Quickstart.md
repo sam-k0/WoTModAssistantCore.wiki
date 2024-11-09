@@ -16,6 +16,7 @@ Just make sure you selected a mod by clicking on its respective entry in the lis
 ### Installing mods
 Right now, only `.wotmod` files can be installed.
 After clicking the button, select the mod file and the mod will be installed in the correct location.
+Alternatively, you can drag-and-drop the `.wotmod` file onto the window.
 
 ### Uninstalling mods
 To uninstall a mod, right click a list entry to bring up the `detail window`.
